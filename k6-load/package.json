@@ -1,0 +1,12 @@
+{
+  "name": "mcq-api",
+  "version": "1.0.0",
+  "description": "Simple GET API for MCQ lists",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

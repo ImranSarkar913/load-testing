@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "question": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "HighTech Transfer Protocol",
+      "HyperText Transmission Protocol",
+      "Host Transfer Protocol"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a JavaScript runtime?",
+    "options": ["Django", "Node.js", "Laravel", "Rails"],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Which HTTP method is typically used to retrieve data?",
+    "options": ["POST", "PUT", "GET", "DELETE"],
+    "answer": 2
+  },
+  {
+    "id": 4,
+    "question": "Which company originally developed JavaScript?",
+    "options": ["Microsoft", "Netscape", "Sun Microsystems", "Google"],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "question": "What is the default port for HTTP?",
+    "options": ["21", "22", "80", "443"],
+    "answer": 2
+  }
+]
